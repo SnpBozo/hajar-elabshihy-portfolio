@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hajar Elabshihy | Senior Graphic Designer</title>
 <meta name="description" content="Hajar Elabshihy, senior graphic designer. Advertising campaigns, social media design and brand identities for brands in Saudi Arabia, Lebanon and Egypt.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hajar Elabshihy | Senior Graphic Designer">
+<meta property="og:description" content="Portfolio 2026. Advertising campaigns, social media design and brand identities for brands in Saudi Arabia, the GCC, Egypt and Lebanon.">
+<meta property="og:image" content="https://snpbozo.github.io/hajar-elabshihy-portfolio/assets/og.jpg">
+<meta property="og:url" content="https://snpbozo.github.io/hajar-elabshihy-portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f3f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23b0554a'/%3E%3Cpath d='M20 16h7v13h10V16h7v32h-7V35H27v13h-7z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -233,6 +241,17 @@ header .wrap{gap:14px}
 .wa:hover span{max-width:180px;padding-right:20px}
 .wa::before{content:"";position:absolute;left:0;top:0;width:56px;height:56px;border-radius:50%;box-shadow:0 0 0 0 rgba(37,211,102,.55);animation:wap 2.4s ease-out infinite}
 @keyframes wap{70%,100%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+/* jump to a brand */
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:-2vh 0 5vh}
+.jump a{display:inline-flex;align-items:center;gap:9px;background:var(--card);border-radius:99px;padding:9px 16px 9px 12px;font-size:13px;font-weight:500;transition:transform .4s var(--ease),box-shadow .4s}
+.jump a:hover{transform:translateY(-3px);box-shadow:0 12px 24px -14px rgba(50,25,20,.4)}
+.jump i{width:10px;height:10px;border-radius:50%;background:var(--k);box-shadow:inset 0 0 0 1px rgba(31,25,23,.12)}
+.jump small{color:var(--mute);font-weight:400;font-size:12px}
+.fd{scroll-margin-top:110px}
+.strip{-webkit-mask:linear-gradient(90deg,#000 calc(100% - 70px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 70px),transparent)}
+.fd .ctl .pg{flex:1;height:2px;background:var(--line);border-radius:2px;margin:0 22px;overflow:hidden}
+.fd .ctl .pg i{display:block;height:100%;width:100%;background:var(--terra);transform-origin:left;transform:scaleX(.1);transition:transform .2s linear}
+.lb .cp{position:absolute;left:0;right:0;bottom:16px;text-align:center;color:#cfc4bf;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
 .sheet{position:fixed;inset:0;z-index:40;background:var(--bg);overflow-y:auto;transform:translateY(102%);transition:transform .7s var(--ease);visibility:hidden}
 .sheet.on{transform:none;visibility:visible}
 .sheet .top{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad);background:rgba(246,243,241,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);font-size:13px}
@@ -263,6 +282,7 @@ header .wrap{gap:14px}
 .rv.in{opacity:1;transform:none}
 
 @media (max-width:900px){
+  .jump{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:calc(var(--pad)*-1);padding-right:var(--pad)}.jump::-webkit-scrollbar{display:none}.jump a{flex:none}
   header{padding:12px 0 10px}header .wrap{flex-wrap:wrap}.tabs{order:3;width:100%}.tabs a{padding:8px 14px}.wa{left:14px;bottom:14px;height:52px;min-width:52px}.wa::before{width:52px;height:52px}.wa svg{margin:0 12px}
   .hero{grid-template-columns:1fr;min-height:0;padding-top:110px}
   .state,.sec-h{grid-template-columns:1fr;gap:16px}
@@ -328,6 +348,7 @@ header .wrap{gap:14px}
 <div class="wrap">
   <section class="sec" id="work">
     <div class="sec-h"><div><span class="tag">My work</span></div><div><h2 class="rv" id="wkh"></h2><p class="rv">Each folder is one brand: what the work was for, its colours, and every piece inside it. Slide sideways to see them all, tap any piece to see it large.</p></div></div>
+    <div class="jump rv" id="jump"></div>
     <div class="fds" id="grid"></div>
   </section>
 
@@ -354,14 +375,14 @@ header .wrap{gap:14px}
 
 <a class="wa" href="https://wa.me/201550867626" target="_blank" rel="noopener" aria-label="Chat with Hajar on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span>Chat on WhatsApp</span></a>
 <div class="sheet" id="sheet"><div class="top"><span id="shn"></span><button id="shx">Close ✕</button></div><div class="wrap" id="shb"></div></div>
-<div class="lb" id="lb"><button class="x">Close ✕</button><button class="p">←</button><img alt=""><button class="n2">→</button></div>
+<div class="lb" id="lb"><button class="x">Close ✕</button><button class="p">←</button><img alt=""><button class="n2">→</button><span class="cp"></span></div>
 
 <script src="assets/brands.js"></script>
 <script src="assets/data.js"></script>
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], pad=n=>String(n).padStart(2,"0");
 const work=b=>ITEMS.filter(t=>t.b===b&&t.k==="work");
-const P=BRANDS.filter(b=>b.id!=="logos"&&work(b.id).length);
+const P=BRANDS.filter(b=>b.id!=="logos"&&b.id!=="myspace"&&work(b.id).length);
 const B=id=>BRANDS.find(b=>b.id===id);
 const marks=ITEMS.filter(t=>t.k==="mark"), nmarks=ITEMS.filter(t=>t.k==="nmark");
 
@@ -388,7 +409,7 @@ const marks=ITEMS.filter(t=>t.k==="mark"), nmarks=ITEMS.filter(t=>t.k==="nmark")
   addEventListener("scroll",f,{passive:true});f()})();
 
 /* stats (real numbers from the portfolio) */
-const S=[[6,"+","Years of experience"],[P.length,"","Brands in this portfolio"],[ITEMS.filter(t=>t.k==="work").length,"+","Designs delivered"],[marks.length+nmarks.length,"","Logos and marks"]];
+const S=[[6,"+","Years of experience"],[P.length,"","Brands in this portfolio"],[P.reduce((n,b)=>n+work(b.id).length,0),"+","Designs delivered"],[marks.length+nmarks.length,"","Logos and marks"]];
 $("#stats").innerHTML=S.map(([n,s,l])=>`<div class="stat rv"><b data-c="${n}" data-s="${s}">0${s}</b><span>${l}</span></div>`).join("");
 /* the numbers count up as you scroll down to them, and back if you scroll up */
 (()=>{const bs=$$("#stats b"),f=()=>bs.forEach(b=>{const r=b.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.96-r.top)/(innerHeight*.46))),q=1-Math.pow(1-k,2);b.textContent=Math.round(+b.dataset.c*q)+b.dataset.s});
@@ -400,12 +421,23 @@ $("#mq").innerHTML=[...marks,...marks].map(t=>`<img src="assets/${t.f}" alt="">`
 /* project cards */
 const lum=h=>{const n=parseInt(h.slice(1),16);return (.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))/255};
 const pal=b=>`<div class="pal">${b.pal.map(c=>`<span class="s" style="--k:${c};--t:${lum(c)>.62?"#1f1917":"#fff"}"><b>${c}</b></span>`).join("")}</div>`;
-$("#wkh").textContent=`${P.length} brands, ${ITEMS.filter(t=>t.k==="work").length} designs. Every folder is open.`;
+$("#wkh").textContent=`${P.length} brands, ${P.reduce((n,b)=>n+work(b.id).length,0)} designs. Every folder is open.`;
 $("#grid").innerHTML=P.map((b,i)=>{const w=work(b.id);
-  return `<article class="fd rv" style="--c1:${b.pal[0]}"><div class="tab"><i></i>${pad(i+1)} — ${b.name}<span>${w.length} pieces</span></div><div class="bd">
+  return `<article class="fd rv" id="b-${b.id}" style="--c1:${b.pal[0]}"><div class="tab"><i></i>${pad(i+1)} — ${b.name}<span>${w.length} pieces</span></div><div class="bd">
   <div class="top"><div><h3>${b.name}</h3><span class="tg">${b.tag}</span><p>${b.d}</p></div><div><span class="pal-l">Brand colours</span>${pal(b)}</div></div>
-  <div class="strip" data-s="${b.id}">${w.map((t,k)=>`<figure data-k="${k}"${k<7?` style="--i:${k}"`:""}><img loading="lazy" draggable="false" width="${t.w}" height="${t.h}" src="assets/${t.t}" alt="${b.name}"></figure>`).join("")}</div>
-  <div class="ctl"><span>Slide to see all ${w.length}</span><span><button data-d="-1" aria-label="Previous">←</button><button data-d="1" aria-label="Next">→</button></span></div></div></article>`}).join("");
+  <div class="strip" data-s="${b.id}">${w.map((t,k)=>`<figure data-k="${k}"${k<7?` style="--i:${k}"`:""}><img loading="lazy" draggable="false" width="${t.w}" height="${t.h}" src="assets/${t.t}" alt="${b.name}" decoding="async"></figure>`).join("")}</div>
+  <div class="ctl"><span>Slide to see all ${w.length}</span><i class="pg"><i></i></i><span><button data-d="-1" aria-label="Previous">←</button><button data-d="1" aria-label="Next">→</button></span></div></div></article>`}).join("");
+$("#jump").innerHTML=P.map(b=>`<a href="#b-${b.id}"><i style="--k:${b.pal[0]}"></i>${b.name}<small>${work(b.id).length}</small></a>`).join("");
+/* folders drift on their own while on screen; hover, touch or the arrows take over */
+(()=>{const still=matchMedia("(prefers-reduced-motion:reduce)").matches,ss=$$(".strip");
+  const vis=new IntersectionObserver(es=>es.forEach(e=>e.target._v=e.isIntersecting),{threshold:.35});
+  ss.forEach(s=>{s._x=0;s._d=1;s._p=0;vis.observe(s);const bar=s.parentNode.querySelector(".pg i");
+    const up=()=>{bar.style.transform=`scaleX(${Math.min(1,(s.scrollLeft+s.clientWidth)/s.scrollWidth).toFixed(3)})`};s.addEventListener("scroll",up,{passive:true});up();
+    const hold=ms=>{s._p=performance.now()+ms};s.addEventListener("pointerenter",()=>hold(1e9));s.addEventListener("pointerleave",()=>hold(900));
+    s.addEventListener("touchstart",()=>hold(5000),{passive:true});s.parentNode.querySelectorAll(".ctl button").forEach(b=>b.addEventListener("click",()=>hold(5000)))});
+  if(!still)(function tick(now){ss.forEach(s=>{if(!s._v||now<s._p)return;const max=s.scrollWidth-s.clientWidth;if(max<8)return;
+      if(Math.abs(s.scrollLeft-s._x)>2)s._x=s.scrollLeft;s._x+=.45*s._d;if(s._x>=max){s._x=max;s._d=-1;s._p=now+1400}else if(s._x<=0){s._x=0;s._d=1;s._p=now+1400}s.scrollLeft=s._x});
+    requestAnimationFrame(tick)})(0)})();
 $$(".strip").forEach(s=>{let d=0,x0=0,l0=0,mv=0;
   s.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse")return;d=1;mv=0;x0=e.clientX;l0=s.scrollLeft});
   addEventListener("pointermove",e=>{if(!d)return;const dx=e.clientX-x0;if(Math.abs(dx)>5)mv=1;s.scrollLeft=l0-dx});
@@ -464,7 +496,7 @@ function openP(id,push=true){const b=B(id),w=work(id),i=P.indexOf(b),nx=P[(i+1)%
   $("#shn").textContent=`${pad(i+1)} / ${pad(P.length)} — ${b.name}`;
   $("#shb").innerHTML=`<div class="head"><div><span class="tag">${b.tag}</span><h2>${b.name}</h2></div><div><p>${b.d}</p>
     <dl><dt>Pieces</dt><dd>${w.length}</dd></dl>${pal(b)}</div></div>
-    <div class="gal">${w.map((t,k)=>`<figure class="${t.w/t.h>1.9?"wide":""}" data-k="${k}"><img loading="${k<6?"eager":"lazy"}" width="${t.w}" height="${t.h}" src="assets/${t.t}" alt="${b.name}"></figure>`).join("")}</div>
+    <div class="gal">${w.map((t,k)=>`<figure class="${t.w/t.h>1.9?"wide":""}" data-k="${k}"><img loading="${k<6?"eager":"lazy"}" width="${t.w}" height="${t.h}" src="assets/${t.t}" alt="${b.name}" decoding="async"></figure>`).join("")}</div>
     <button class="nx" data-b="${nx.id}"><span><small>Next project</small><b>${nx.name}</b></span><span class="arr">↗</span></button>`;
   sheet.scrollTop=0;sheet.classList.add("on");setTimeout(()=>{const q=sheet.querySelector(".pal");q&&q.classList.add("in")},350);document.body.classList.add("lock");if(push)history.pushState({p:id},"","#"+id)}
 function closeP(){sheet.classList.remove("on");document.body.classList.remove("lock")}
@@ -476,7 +508,7 @@ if(B(location.hash.slice(1))&&work(location.hash.slice(1)).length)openP(location
 
 /* lightbox */
 const lb=$("#lb");
-function show(k){cur=(k+list.length)%list.length;lb.querySelector("img").src="assets/"+list[cur].f;lb.classList.add("on")}
+function show(k){cur=(k+list.length)%list.length;lb.querySelector("img").src="assets/"+list[cur].f;lb.querySelector(".cp").textContent=B(list[cur].b).name+" · "+(cur+1)+" / "+list.length;lb.classList.add("on")}
 lb.querySelector(".x").onclick=()=>lb.classList.remove("on");lb.querySelector(".p").onclick=()=>show(cur-1);lb.querySelector(".n2").onclick=()=>show(cur+1);
 lb.onclick=e=>{if(e.target===lb)lb.classList.remove("on")};
 addEventListener("keydown",e=>{if(lb.classList.contains("on")){if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowRight")show(cur+1);if(e.key==="ArrowLeft")show(cur-1)}
