@@ -409,10 +409,10 @@ const marks=ITEMS.filter(t=>t.k==="mark"), nmarks=ITEMS.filter(t=>t.k==="nmark")
   addEventListener("scroll",f,{passive:true});f()})();
 
 /* stats (real numbers from the portfolio) */
-const S=[[6,"+","Years of experience"],[P.length,"","Brands in this portfolio"],[P.reduce((n,b)=>n+work(b.id).length,0),"+","Designs delivered"],[marks.length+nmarks.length,"","Logos and marks"]];
+const S=[[6,"+","Years of experience"],[500,"+","Brands worked with"],[2000,"+","Designs delivered"],[marks.length+nmarks.length,"","Logos and marks"]];
 $("#stats").innerHTML=S.map(([n,s,l])=>`<div class="stat rv"><b data-c="${n}" data-s="${s}">0${s}</b><span>${l}</span></div>`).join("");
 /* the numbers count up as you scroll down to them, and back if you scroll up */
-(()=>{const bs=$$("#stats b"),f=()=>bs.forEach(b=>{const r=b.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.96-r.top)/(innerHeight*.46))),q=1-Math.pow(1-k,2);b.textContent=Math.round(+b.dataset.c*q)+b.dataset.s});
+(()=>{const bs=$$("#stats b"),f=()=>bs.forEach(b=>{const r=b.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.96-r.top)/(innerHeight*.46))),q=1-Math.pow(1-k,2);b.textContent=Math.round(+b.dataset.c*q).toLocaleString("en-US")+b.dataset.s});
   addEventListener("scroll",f,{passive:true});addEventListener("resize",f);f()})();
 
 /* logo marquee */
@@ -421,7 +421,7 @@ $("#mq").innerHTML=[...marks,...marks].map(t=>`<img src="assets/${t.f}" alt="">`
 /* project cards */
 const lum=h=>{const n=parseInt(h.slice(1),16);return (.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))/255};
 const pal=b=>`<div class="pal">${b.pal.map(c=>`<span class="s" style="--k:${c};--t:${lum(c)>.62?"#1f1917":"#fff"}"><b>${c}</b></span>`).join("")}</div>`;
-$("#wkh").textContent=`${P.length} brands, ${P.reduce((n,b)=>n+work(b.id).length,0)} designs. Every folder is open.`;
+$("#wkh").textContent=`${P.length} brands, ${P.reduce((n,b)=>n+work(b.id).length,0)} designs picked from the work. Every folder is open.`;
 $("#grid").innerHTML=P.map((b,i)=>{const w=work(b.id);
   return `<article class="fd rv" id="b-${b.id}" style="--c1:${b.pal[0]}"><div class="tab"><i></i>${pad(i+1)} — ${b.name}<span>${w.length} pieces</span></div><div class="bd">
   <div class="top"><div><h3>${b.name}</h3><span class="tg">${b.tag}</span><p>${b.d}</p></div><div><span class="pal-l">Brand colours</span>${pal(b)}</div></div>
