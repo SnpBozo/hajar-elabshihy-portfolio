@@ -1,4 +1,6 @@
 window.BRANDS = [
+ {id:"vibz",     name:"VIBZ",         c:"#fbe3d8", pal:["#f04e23","#3a1e14","#ffc72c"], tag:"Specialty coffee that hits fast.",
+  d:"A self-initiated concept brand for Gen Z in Dubai: strategy, identity, five campaigns, packaging and motion. BE AWAKE. BE LOUD. Custom roasted in small batches. FULL OF VIBZ. Scenes made with AI tools, logos placed from the vectors."},
  {id:"tabby",    name:"Tabby",        c:"#3be8b0", pal:["#3be8b0","#ff3fa4","#ffb21a"], tag:"Buy now, pay later — in neon.",
   d:"A campaign that simplifies shopping for the new generation — making it easier to buy what they love and pay later without the hassle of installments."},
  {id:"usool",    name:"USOOL",        c:"#0e3a47", pal:["#0e3a47","#2fd1c5","#d9b46a"], tag:"Real estate, investment-ready.",
@@ -25,6 +27,4 @@ window.BRANDS = [
   d:"Branding for a premium Carrara marble house — deep blue, warm coral and stone textures."},
  {id:"luxen",    name:"Luxén",        c:"#4b5131", pal:["#4b5131","#c69255","#ead8c3"], tag:"The art of aristocratic couture.",
   d:"Identity for a haute-couture atelier — olive, camel and parchment. Each piece begins as a personal journey."},
- {id:"vibz",     name:"Vibz Coffee",  c:"#f6e3d8", pal:["#e8442a","#f5c518","#3a1d14"], tag:"Full of vibz.",
-  d:"A playful coffee brand — custom-roasted, hand-drawn characters, bold red and sunny yellow across packaging and digital."},
 ];
