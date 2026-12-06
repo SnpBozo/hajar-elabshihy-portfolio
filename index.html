@@ -381,8 +381,8 @@ header .wrap{gap:14px}
 <div class="sheet" id="sheet"><div class="top"><span id="shn"></span><button id="shx">Close ✕</button></div><div class="wrap" id="shb"></div></div>
 <div class="lb" id="lb"><button class="x">Close ✕</button><button class="p">←</button><img alt=""><button class="n2">→</button><span class="cp"></span></div>
 
-<script src="assets/brands.js?v=5"></script>
-<script src="assets/data.js?v=5"></script>
+<script src="assets/brands.js?v=6"></script>
+<script src="assets/data.js?v=6"></script>
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], pad=n=>String(n).padStart(2,"0");
 const work=b=>ITEMS.filter(t=>t.b===b&&t.k==="work");
@@ -396,7 +396,7 @@ const marks=ITEMS.filter(t=>t.k==="mark"), nmarks=ITEMS.filter(t=>t.k==="nmark")
 /* best work orbiting the name */
 (()=>{const ring=$("#ring"),sec=$("#orbit"),por=P.map(b=>work(b.id).filter(t=>t.w/t.h<1.05)),pick=[];
   for(let r=0;r<3&&pick.length<14;r++)por.forEach(w=>{if(w[r]&&pick.length<14)pick.push(w[r])});
-  ring.innerHTML=pick.map(t=>`<img src="assets/${t.t}?v=5" alt="${B(t.b).name}">`).join("");
+  ring.innerHTML=pick.map(t=>`<img src="assets/${t.t}?v=6" alt="${B(t.b).name}">`).join("");
   const im=[...ring.children],n=im.length,still=matchMedia("(prefers-reduced-motion:reduce)").matches;let on=false;
   const h2=sec.querySelector("h2");
   /* make the section tall enough that the front cards are never cut */
@@ -421,7 +421,7 @@ $("#stats").innerHTML=S.map(([n,s,l])=>`<div class="stat rv"><b data-c="${n}" da
 
 /* logo marquee */
 const mqs=[];{const cl=ITEMS.filter(t=>t.k==="client"),n=Math.max(marks.length,cl.length);for(let i=0;i<n;i++){cl[i]&&mqs.push(cl[i]);marks[i]&&mqs.push(marks[i])}}
-$("#mq").innerHTML=[...mqs,...mqs].map(t=>`<img src="assets/${t.f}?v=5" alt="" style="height:${Math.round(Math.max(26,Math.min(58,46*Math.pow(2.6/(t.w/t.h),.5))))}px">`).join("");
+$("#mq").innerHTML=[...mqs,...mqs].map(t=>`<img src="assets/${t.f}?v=6" alt="" style="height:${Math.round(Math.max(26,Math.min(58,46*Math.pow(2.6/(t.w/t.h),.5))))}px">`).join("");
 
 /* project cards */
 const lum=h=>{const n=parseInt(h.slice(1),16);return (.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))/255};
@@ -430,7 +430,7 @@ $("#wkh").textContent=`${P.length} brands, ${P.reduce((n,b)=>n+work(b.id).length
 $("#grid").innerHTML=P.map((b,i)=>{const w=work(b.id);
   return `<article class="fd rv" id="b-${b.id}" style="--c1:${b.pal[0]}"><div class="tab"><i></i>${pad(i+1)} — ${b.name}<span>${w.length} pieces</span></div><div class="bd">
   <div class="top"><div><h3>${b.name}</h3><span class="tg">${b.tag}</span><p>${b.d}</p></div><div><span class="pal-l">Brand colours</span>${pal(b)}</div></div>
-  <div class="strip" data-s="${b.id}">${w.map((t,k)=>`<figure data-k="${k}"${k<7?` style="--i:${k}"`:""}><img loading="lazy" draggable="false" width="${t.w}" height="${t.h}" src="assets/${t.t}?v=5" alt="${b.name}" decoding="async"></figure>`).join("")}</div>
+  <div class="strip" data-s="${b.id}">${w.map((t,k)=>`<figure data-k="${k}"${k<7?` style="--i:${k}"`:""}><img loading="lazy" draggable="false" width="${t.w}" height="${t.h}" src="assets/${t.t}?v=6" alt="${b.name}" decoding="async"></figure>`).join("")}</div>
   <div class="ctl"><span>Slide to see all ${w.length}</span><i class="pg"><i></i></i><span><button data-d="-1" aria-label="Previous">←</button><button data-d="1" aria-label="Next">→</button></span></div></div></article>`}).join("");
 $("#jump").innerHTML=P.map(b=>`<a href="#b-${b.id}"><i style="--k:${b.pal[0]}"></i>${b.name}<small>${work(b.id).length}</small></a>`).join("");
 /* folders drift on their own while on screen; hover, touch or the arrows take over */
@@ -457,7 +457,7 @@ const SV=[["Advertising campaigns","Concepts and key visuals that carry one idea
  ["Brand identity","Logo, color, typography and applications, built as one system that holds together everywhere.",["marble","luxen","vibz"]],
  ["Logo design","Marks explored widely, then refined to the one that fits the name and the business.",[]]];
 $("#acc").innerHTML=SV.map(([t,d,bs],i)=>`<div class="it${i?"":" on"}"><button><small>${pad(i+1)}</small>${t}<span class="pl"></span></button><div class="pn"><div><p>${d}</p><div class="th">${
-  (bs.length?bs.map(id=>(work(id).find(x=>x.w/x.h<1.1)||work(id)[0])):marks.slice(0,0)).filter(Boolean).map(x=>`<img loading="lazy" src="assets/${x.t}?v=5" alt="">`).join("")}</div></div></div></div>`).join("");
+  (bs.length?bs.map(id=>(work(id).find(x=>x.w/x.h<1.1)||work(id)[0])):marks.slice(0,0)).filter(Boolean).map(x=>`<img loading="lazy" src="assets/${x.t}?v=6" alt="">`).join("")}</div></div></div></div>`).join("");
 $$("#acc .it button").forEach(b=>b.onclick=()=>{const it=b.parentNode,was=it.classList.contains("on");$$("#acc .it").forEach(x=>x.classList.remove("on"));if(!was)it.classList.add("on")});
 
 /* experience */
@@ -472,8 +472,8 @@ const XP=[["2026","Senior Graphic Designer","KAIR Education · Saudi Arabia","Bi
 $("#xp").innerHTML=XP.map(([y,r,c,d])=>`<div class="rv"><small>${y}</small><p><b>${r}</b><span>${c}</span><i>${d}</i></p></div>`).join("");
 
 /* logofolio */
-$("#marks").innerHTML=marks.map(t=>`<div class="rv"><img loading="lazy" src="assets/${t.f}?v=5" alt="logo"></div>`).join("");
-$("#nmarks").innerHTML=nmarks.map(t=>`<div class="rv"><img loading="lazy" src="assets/${t.f}?v=5" alt="N mark"></div>`).join("");
+$("#marks").innerHTML=marks.map(t=>`<div class="rv"><img loading="lazy" src="assets/${t.f}?v=6" alt="logo"></div>`).join("");
+$("#nmarks").innerHTML=nmarks.map(t=>`<div class="rv"><img loading="lazy" src="assets/${t.f}?v=6" alt="N mark"></div>`).join("");
 
 /* logos: a spotlight moves over the marks, a wave runs through the N studies */
 if(!matchMedia("(prefers-reduced-motion:reduce)").matches){const hot=(el,ms)=>{el.classList.add("hot");setTimeout(()=>el.classList.remove("hot"),ms)};
@@ -501,7 +501,7 @@ function openP(id,push=true){const b=B(id),w=work(id),i=P.indexOf(b),nx=P[(i+1)%
   $("#shn").textContent=`${pad(i+1)} / ${pad(P.length)} — ${b.name}`;
   $("#shb").innerHTML=`<div class="head"><div><span class="tag">${b.tag}</span><h2>${b.name}</h2></div><div><p>${b.d}</p>
     <dl><dt>Pieces</dt><dd>${w.length}</dd></dl>${pal(b)}</div></div>
-    <div class="gal">${w.map((t,k)=>`<figure class="${t.w/t.h>1.9?"wide":""}" data-k="${k}"><img loading="${k<6?"eager":"lazy"}" width="${t.w}" height="${t.h}" src="assets/${t.t}?v=5" alt="${b.name}" decoding="async"></figure>`).join("")}</div>
+    <div class="gal">${w.map((t,k)=>`<figure class="${t.w/t.h>1.9?"wide":""}" data-k="${k}"><img loading="${k<6?"eager":"lazy"}" width="${t.w}" height="${t.h}" src="assets/${t.t}?v=6" alt="${b.name}" decoding="async"></figure>`).join("")}</div>
     <button class="nx" data-b="${nx.id}"><span><small>Next project</small><b>${nx.name}</b></span><span class="arr">↗</span></button>`;
   sheet.scrollTop=0;sheet.classList.add("on");setTimeout(()=>{const q=sheet.querySelector(".pal");q&&q.classList.add("in")},350);document.body.classList.add("lock");if(push)history.pushState({p:id},"","#"+id)}
 function closeP(){sheet.classList.remove("on");document.body.classList.remove("lock")}
@@ -513,7 +513,7 @@ if(B(location.hash.slice(1))&&work(location.hash.slice(1)).length)openP(location
 
 /* lightbox */
 const lb=$("#lb");
-function show(k){cur=(k+list.length)%list.length;lb.querySelector("img").src="assets/"+list[cur].f+"?v=5";lb.querySelector(".cp").textContent=B(list[cur].b).name+" · "+(cur+1)+" / "+list.length;lb.classList.add("on")}
+function show(k){cur=(k+list.length)%list.length;lb.querySelector("img").src="assets/"+list[cur].f+"?v=6";lb.querySelector(".cp").textContent=B(list[cur].b).name+" · "+(cur+1)+" / "+list.length;lb.classList.add("on")}
 lb.querySelector(".x").onclick=()=>lb.classList.remove("on");lb.querySelector(".p").onclick=()=>show(cur-1);lb.querySelector(".n2").onclick=()=>show(cur+1);
 lb.onclick=e=>{if(e.target===lb)lb.classList.remove("on")};
 addEventListener("keydown",e=>{if(lb.classList.contains("on")){if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowRight")show(cur+1);if(e.key==="ArrowLeft")show(cur-1)}
