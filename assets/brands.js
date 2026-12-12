@@ -3,6 +3,8 @@ window.BRANDS = [
   d:"A self-initiated concept brand for Gen Z in Dubai: strategy, identity, five campaigns, packaging and motion. BE AWAKE. BE LOUD. Custom roasted in small batches. FULL OF VIBZ. Scenes made with AI tools, logos placed from the vectors."},
  {id:"tabby",    name:"Tabby",        c:"#3be8b0", pal:["#3be8b0","#ff3fa4","#ffb21a"], tag:"Buy now, pay later — in neon.",
   d:"A campaign that simplifies shopping for the new generation — making it easier to buy what they love and pay later without the hassle of installments."},
+ {id:"nmc",      name:"NMC Healthcare", c:"#0b2447", pal:["#0b2447","#2e5bff","#f3ede3"], tag:"Earned, every day.",
+  d:"A self-initiated rebrand concept for one of the UAE's largest private healthcare groups: brand guidelines, three campaigns, three reels, website and mobile, hospital spaces, fully bilingual in Arabic and English. Concept only, not affiliated with or commissioned by NMC."},
  {id:"usool",    name:"USOOL",        c:"#0e3a47", pal:["#0e3a47","#2fd1c5","#d9b46a"], tag:"Real estate, investment-ready.",
   d:"USOOL presents real-estate assets with clarity and confidence — turning listings into investment-ready opportunities with structured information and market-driven valuation."},
  {id:"lapis",    name:"Lapis",        c:"#23b5c6", pal:["#23b5c6","#0d5e4a","#e9d7b5"], tag:"Fine jewelry, cold light.",
